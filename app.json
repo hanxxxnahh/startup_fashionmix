@@ -1,0 +1,39 @@
+{
+  "name": "FashionMix",
+  "tagline": "Deine Garderobe. Mehr Möglichkeiten.",
+  "description": "Entdecke neue Outfits, kombiniere deine Kleidung und shoppe passende Teile – alles in einer App.",
+  "language": "de",
+  "project": {
+    "program": "Youngpreneurs",
+    "location": "Bern"
+  },
+  "contact": {
+    "email": "fashionmixxxx@gmail.com"
+  },
+  "theme": {
+    "colors": {
+      "inkDeep": "#08191d",
+      "ink": "#0d2429",
+      "forest": "#12332f",
+      "sage": "#7fb5a0",
+      "cream": "#f2ebe3"
+    },
+    "font": "Plus Jakarta Sans"
+  },
+  "navigation": [
+    { "label": "Funktionen", "target": "#funktionen" },
+    { "label": "Über uns", "target": "#ueber-uns" }
+  ],
+  "features": [
+    "Deine Garderobe immer dabei",
+    "Nachhaltiger konsumieren",
+    "Neue Looks entdecken",
+    "Passende Teile direkt finden"
+  ],
+  "steps": [
+    "Teile hochladen",
+    "Automatisch kategorisieren",
+    "Outfit-Vorschläge erhalten",
+    "Passende Teile neu oder secondhand finden"
+  ]
+}
