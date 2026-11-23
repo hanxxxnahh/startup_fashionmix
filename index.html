@@ -21,13 +21,12 @@
 </head>
 <body>
 
+  <!-- Scroll-Fortschritt -->
+  <div class="progress" aria-hidden="true"></div>
+
   <!-- Kopfzeile -->
   <header class="site-header" id="top">
     <div class="header-inner">
-      <nav class="header-nav" aria-label="Hauptnavigation">
-        <a href="#funktionen">Funktionen</a>
-        <a href="#ueber-uns">Über uns</a>
-      </nav>
       <a class="brand" href="#top" aria-label="FashionMix – zum Seitenanfang">
         <svg class="brand-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M12 8.2V7.4a2.4 2.4 0 1 0-2.4-2.4"/>
@@ -35,6 +34,11 @@
         </svg>
         <span>FashionMix</span>
       </a>
+      <nav class="header-nav" aria-label="Hauptnavigation">
+        <a href="#funktionen">Funktionen</a>
+        <a href="#ueber-uns">Über uns</a>
+        <a class="nav-cta" href="mailto:fashionmixxxx@gmail.com?subject=Early%20Access%20FashionMix">Early Access</a>
+      </nav>
     </div>
   </header>
 
@@ -46,7 +50,22 @@
       <div class="hero-glow hero-glow-blue" aria-hidden="true"></div>
 
       <div class="hero-content">
-        <h1 id="hero-title" class="hero-title" data-split>Entdecke neue Outfits, kombiniere deine Kleidung und shoppe passende Teile – alles in einer App.</h1>
+        <p class="hero-pill">
+          <span class="hero-pill-dot" aria-hidden="true"></span>
+          Ein Projekt von Youngpreneurs Bern
+        </p>
+
+        <div class="hero-panel">
+          <h1 id="hero-title" class="hero-title" data-split>Entdecke neue Outfits, kombiniere deine Kleidung und shoppe passende Teile – <em>alles in einer App.</em></h1>
+        </div>
+
+        <div class="hero-actions">
+          <a class="button" href="mailto:fashionmixxxx@gmail.com?subject=Early%20Access%20FashionMix">
+            Early Access sichern
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="button button-ghost" href="#vorschau">App entdecken</a>
+        </div>
       </div>
 
       <a class="scroll-cue" href="#vorschau" aria-label="Nach unten scrollen">
@@ -56,15 +75,43 @@
     </section>
 
     <!-- App-Vorschau -->
-    <section class="showcase" id="vorschau" aria-label="App-Vorschau">
-      <div class="showcase-frame" data-scale-on-scroll>
-        <img src="images/beispiel_app.jpeg" width="1600" height="800">
+    <section class="showcase" id="vorschau" aria-labelledby="showcase-title">
+      <div class="showcase-head">
+        <p class="eyebrow">Ein Blick in die App</p>
+        <h2 id="showcase-title" class="showcase-title">Deine Garderobe und der passende Outfit-Vorschlag.</h2>
+      </div>
+
+      <div class="showcase-stage">
+        <div class="showcase-frame" data-scale-on-scroll>
+          <img src="images/beispiel_app.jpeg" alt="Die FashionMix-App auf einem Smartphone: Meine Garderobe mit 42 Teilen und ein Outfit-Vorschlag" width="1600" height="800">
+        </div>
+
+        <div class="chip chip-a" aria-hidden="true">
+          <span class="chip-icon">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8.2V7.4a2.4 2.4 0 1 0-2.4-2.4"/><path d="M12 8.2 3.2 14.6a1.2 1.2 0 0 0 .7 2.2h16.2a1.2 1.2 0 0 0 .7-2.2L12 8.2Z"/></svg>
+          </span>
+          <span>
+            <strong><span data-count="42">42</span> Teile</strong>
+            <small>in deiner Garderobe</small>
+          </span>
+        </div>
+
+        <div class="chip chip-b" aria-hidden="true">
+          <span class="chip-icon">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>
+          </span>
+          <span>
+            <strong>Outfit-Vorschlag</strong>
+            <small>passend zu deinen Teilen</small>
+          </span>
+        </div>
       </div>
     </section>
 
     <!-- Vorteile -->
     <section class="section section-light benefits" id="funktionen" aria-labelledby="benefits-title">
       <div class="container narrow center">
+        <p class="eyebrow">Vorteile</p>
         <h2 id="benefits-title" class="section-title">Deine Garderobe. Smarter. Nachhaltiger. Persönlicher.</h2>
         <p class="lead">Alles, was du anziehst, an einem Ort – und die passenden Ideen gleich dazu.</p>
       </div>
@@ -80,9 +127,15 @@
           <img src="images/function.jpeg" alt="Ein Kleidungsstück wird mit dem Smartphone fotografiert und in die App hochgeladen" width="513" height="291" loading="lazy">
         </figure>
         <div class="split-text">
+          <p class="eyebrow">Ablauf</p>
           <h2 id="how-title" class="section-title">So funktioniert’s</h2>
           <p class="lead">Fotografiere deine Kleidungsstücke und lade sie hoch. FashionMix sortiert sie automatisch in deine digitale Garderobe.</p>
           <p class="body">Daraus entstehen Outfit-Vorschläge, die zu dem passen, was du schon besitzt. Fehlt noch etwas? Passende Teile findest du direkt in der App – neu oder secondhand.</p>
+          <ol class="steps">
+            <li>Kleidung fotografieren</li>
+            <li>Automatisch sortieren lassen</li>
+            <li>Outfits entdecken und shoppen</li>
+          </ol>
         </div>
       </div>
     </section>
@@ -91,6 +144,7 @@
     <section class="section section-light outfits" aria-labelledby="outfits-title">
       <div class="container split split-reverse">
         <div class="split-text">
+          <p class="eyebrow">Dein Stil</p>
           <h2 id="outfits-title" class="section-title">Outfits, die zu deinem Stil passen</h2>
           <p class="lead">Kombiniere, was du hast – und speichere die Looks, die dir gefallen.</p>
           <p class="body">Mit einem Tipp auf das Herz merkst du dir deine Favoriten und hast sie immer griffbereit, wenn du dich morgens entscheiden musst.</p>
@@ -103,15 +157,20 @@
 
     <!-- Über uns -->
     <section class="section section-deep about" id="ueber-uns" aria-labelledby="about-title">
-      <div class="container narrow">
-        <h2 id="about-title" class="section-title">Über uns</h2>
-        <p class="about-lead">Vier junge Köpfe. Eine gemeinsame Vision.</p>
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-head">
+            <p class="eyebrow">Das Team</p>
+            <h2 id="about-title" class="section-title">Über uns</h2>
+            <p class="about-lead">Vier junge Köpfe. Eine gemeinsame Vision.</p>
+          </div>
 
-        <div class="prose">
-          <p>Wir sind FashionMix – ein vierköpfiges Team aus dem Youngpreneurs-Programm in Bern.</p>
-          <p>Wir kommen aus unterschiedlichen Ausbildungsrichtungen, teilen aber eine gemeinsame Begeisterung für Unternehmertum, Innovation und neue Ideen.</p>
-          <p>Mit FashionMix möchten wir Mode und Technologie miteinander verbinden. Unsere Vision ist eine App, die es ermöglicht, die eigene Garderobe digital zu organisieren, individuelle Outfit-Vorschläge zu erhalten und passende Kleidungsstücke neu oder secondhand zu entdecken.</p>
-          <p>Dabei möchten wir nicht nur den Alltag vereinfachen, sondern auch zu einem bewussteren Umgang mit Kleidung beitragen.</p>
+          <div class="prose">
+            <p>Wir sind FashionMix – ein vierköpfiges Team aus dem Youngpreneurs-Programm in Bern.</p>
+            <p>Wir kommen aus unterschiedlichen Ausbildungsrichtungen, teilen aber eine gemeinsame Begeisterung für Unternehmertum, Innovation und neue Ideen.</p>
+            <p>Mit FashionMix möchten wir Mode und Technologie miteinander verbinden. Unsere Vision ist eine App, die es ermöglicht, die eigene Garderobe digital zu organisieren, individuelle Outfit-Vorschläge zu erhalten und passende Kleidungsstücke neu oder secondhand zu entdecken.</p>
+            <p>Dabei möchten wir nicht nur den Alltag vereinfachen, sondern auch zu einem bewussteren Umgang mit Kleidung beitragen.</p>
+          </div>
         </div>
 
         <div class="vision">
@@ -142,6 +201,7 @@
     <div class="footer-inner">
       <p>Kontakt: <a href="mailto:fashionmixxxx@gmail.com">fashionmixxxx@gmail.com</a></p>
       <p class="footer-note">FashionMix – ein Projekt von Youngpreneurs Bern</p>
+      <a class="footer-top" href="#top">Nach oben ↑</a>
     </div>
   </footer>
 
